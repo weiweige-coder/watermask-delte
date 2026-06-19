@@ -1,0 +1,39 @@
+# Python/runtime
+.build_venv/
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local app state
+.watermark_ui_tmp/
+.watermark_ui_output.json
+cleanwater/
+
+# Build outputs
+build/
+dist/
+*.spec.bak
+
+# Large local binaries and downloaded tools
+tools/*
+!tools/.gitkeep
+ffmpeg.exe
+
+# Downloaded model repositories and weights
+models/propainter/ProPainter/
+models/propainter/weights/
+models/**/*.pth
+models/**/*.pt
+models/**/*.safetensors
+models/**/*.ckpt
+
+# Logs/temp
+*.log
+*.tmp
+*.download
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
